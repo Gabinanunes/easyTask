@@ -1,4 +1,4 @@
-# EasyTask 📱
+# EasyTask 
 
 **Organize seu dia, conquiste seus objetivos.**
 
